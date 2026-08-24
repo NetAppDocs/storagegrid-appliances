@@ -38,7 +38,7 @@ NOTE: See the information about viewing status indicators to verify the failure.
 The twelve drives are in the following positions in the chassis (front of chassis with bezel removed shown): 
 +
 image::../media/sgf6212_front_with_ssds.png["Drive locations"] 
-
++
 You can also use the Grid Manager to monitor the status of the SSD drives. Select *Nodes*. Then select `*Storage Node*` > *Hardware*. If a drive has failed, the Storage RAID Mode field contains a message about which drive has failed.
 
 [start=2]
