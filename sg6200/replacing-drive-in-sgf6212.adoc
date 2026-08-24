@@ -38,61 +38,7 @@ NOTE: See the information about viewing status indicators to verify the failure.
 The twelve drives are in the following positions in the chassis (front of chassis with bezel removed shown): 
 +
 image::../media/sgf6212_front_with_ssds.png["Drive locations"] 
-+
-[options="header"]
-|===
-|Position| Drive  
-a|
-1
-a|
-HDD00
-a|
-2
-a|
-HDD01
-a|
-3
-a|
-HDD02
-a|
-4
-a|
-HDD03
-a|
-5
-a|
-HDD04
-a|
-6
-a|
-HDD05
-a|
-7
-a|
-HDD06
-a|
-8
-a|
-HDD07
-a|
-9
-a|
-HDD08
-a|
-10
-a|
-HDD09
-a|
-11
-a|
-HDD10
-a|
-12
-a|
-HDD11
 
-
-|=== 
 You can also use the Grid Manager to monitor the status of the SSD drives. Select *Nodes*. Then select `*Storage Node*` > *Hardware*. If a drive has failed, the Storage RAID Mode field contains a message about which drive has failed.
 
 [start=2]
@@ -128,3 +74,5 @@ You can check the status of the rebuild by using the Grid Manager.
 . In the Grid Manager, go to *Nodes* > `*appliance Storage Node*` > *Hardware*. In the StorageGRID Appliance section of the page, verify that the Storage RAID mode is healthy.
 
 include::../_include/fru-statement.adoc[] 
+
+// 2026 AUG 24, SGRIDDOC-275
