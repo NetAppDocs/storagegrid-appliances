@@ -9,11 +9,13 @@ summary: 'The SGF6112 storage appliance contains 12 SSD drives. Data on the driv
 :imagesdir: ../media/
 
 [.lead]
-The SGF6112 storage appliance contains 12 SSD drives. Data on the drives is protected by a RAID scheme that enables the appliance to recover from any single drive failure without having to copy data from another node. 
+The SGF6112 storage appliance contains 12 SSD drives. For an SGF6112 operating as a Storage Node, data on the drives is protected by a RAID scheme that enables the appliance to recover from any single drive failure without having to copy data from another node. For an SGF6112 operating as a Gateway Node, a single drive failure results in a reduction in cache capacity.
 
 // Similar procedure for SG110 and SG1100 - unable to use includes due to differences in configuration, not operation.
 
-The failure of a second drive before an initial drive failure has been corrected might require data be copied from other nodes to restore redundancy. This restoration of redundancy can take longer, and might be impossible, if single-copy ILM rules are in use or were used in the past, or if data redundancy has been impacted by failures on other nodes. Therefore, if one of the SGF6112 drives fails, you must replace it as soon as possible to ensure redundancy.
+If the SGF6112 is operating as a Storage Node, the failure of a second drive before an initial drive failure has been corrected might require data be copied from other nodes to restore redundancy. This restoration of redundancy can take longer, and might be impossible, if single-copy ILM rules are in use or were used in the past, or if data redundancy has been impacted by failures on other nodes. Therefore, if one of the SGF6112 drives fails, you must replace it as soon as possible to ensure redundancy.
+
+If the SGF6112 is operating as a Gateway Node, each drive failure in the SGF6112 results in a further reduction in cache capacity. In addition, any cached data on the failed drive will no longer be cached. Additional drive failures might result in a failure of the operating system, so you must replace a failed drive as soon as possible to ensure availability.
 
 .Before you begin
 
