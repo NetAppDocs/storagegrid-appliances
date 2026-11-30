@@ -1,0 +1,46 @@
+//SANtricity OS upgrade path steps for E2800-based storage controllers. For the SG5700 and SG6000.
+SANtricity OS is upgraded separately from StorageGRID. Before you use Grid Manager to upgrade SANtricity OS, install the latest hotfix on your current StorageGRID release so that the required StorageGRID-specific NVSRAM is available. See https://docs.netapp.com/us-en/storagegrid/maintain/storagegrid-hotfix-procedure.html[StorageGRID hotfix procedure^].
+
+.Find your current SANtricity OS version
+
+. Sign in to the Grid Manager using a https://docs.netapp.com/us-en/storagegrid/admin/web-browser-requirements.html[supported web browser^].
+. Select *MAINTENANCE* > *System* > *Software update*.
+. In the SANtricity OS update section, select *Update*.
++
+The SANtricity OS version for each appliance node is listed in the table.
+
+.Upgrade paths to SANtricity OS 11.90R5
+
+[cols="1,2,3",options="header"]
+|===
+| Current SANtricity OS version | Upgrade path | StorageGRID hotfix requirement
+
+| Earlier than 11.70.5P1
+| Upgrade to 11.70.5R1, and then upgrade to 11.90R5.
+| The NVSRAM for 11.70.5 has been included since StorageGRID 11.7.0.3.
+
+| 11.70.5P1
+| Upgrade directly to 11.90R5.
+| Install the latest hotfix on your StorageGRID release. The minimum required version is 11.8.0.13, 11.9.0.6, or 12.0.0.
+
+| 11.70.5R1
+| Upgrade directly to 11.90R5.
+| Install the latest hotfix on your StorageGRID release. The minimum required version is 11.8.0.13, 11.9.0.6, or 12.0.0.
+
+| 11.80GA
+| Upgrade to 11.90R3, and then upgrade to 11.90R5.
+| Install the latest hotfix on your StorageGRID release. The minimum required version is 11.8.0.13, 11.9.0.6, or 12.0.0.
+
+| 11.80P1
+| Upgrade to 11.90R3, and then upgrade to 11.90R5.
+| Install the latest hotfix on your StorageGRID release. The minimum required version is 11.8.0.13, 11.9.0.6, or 12.0.0.
+
+| Any 11.80.1.x release, including 11.80.1GA and 11.80.1R4
+| Upgrade directly to 11.90R5.
+| Install the latest hotfix on your StorageGRID release. The minimum required version is 11.8.0.13, 11.9.0.6, or 12.0.0.
+|===
+
+CAUTION: If your current version is 11.80GA or 11.80P1, you must upgrade to 11.90R3 first. Upgrading directly from those versions to 11.90R4 or later causes a timestamp validation failure.
+
+//TODO: confirm where 11.90R3 (download link 2024.10) and 11.70.5R1 are published.
+Download the SANtricity OS files from https://mysupport.netapp.com/site/products/all/details/storagegrid-appliance/downloads-tab[NetApp Downloads: StorageGRID Appliance^].
