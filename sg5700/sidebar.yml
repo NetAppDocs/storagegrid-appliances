@@ -12,8 +12,6 @@ entries:
       entries:
       - title: About upgrading SANtricity OS on a SG5700 storage controller
         url: "/sg5700/upgrading-santricity-os-on-storage-controller.html"
-      - title: Determine the SANtricity OS upgrade path for SG5700 storage controllers
-        url: "/sg5700/determining-santricity-os-upgrade-path-sg5700.html"
       - title: Upgrade SANtricity OS on storage controllers using Grid Manager
         url: "/sg5700/upgrading-santricity-os-on-storage-controllers-using-grid-manager-sg5700.html"
       - title: Upgrade SANtricity OS on E2800 controller using maintenance mode

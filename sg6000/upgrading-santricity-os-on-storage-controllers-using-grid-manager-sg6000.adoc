@@ -16,5 +16,4 @@ include::../_include/upgrading-santricity-os-on-storage-controllers-using-grid-m
 .Related information
 
 * https://mysupport.netapp.com/matrix[NetApp Interoperability Matrix Tool^]
-* link:determining-santricity-os-upgrade-path-sg6000.html[Determine the SANtricity OS upgrade path for SG6000 storage controllers]
 * link:upgrading-santricity-os-on-storage-controllers-using-maintenance-mode-sg6000.html[Upgrade SANtricity OS on storage controllers using maintenance mode]
